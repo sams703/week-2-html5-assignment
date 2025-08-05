@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>week 2 -Enhanced HTML</title>
+    </head>
+    <html>
+    <body>
+
+<h2>ordered list</h2>
+        <ol>
+            <li>monday</li>
+            <li>tuesday</li>
+            <li>wednesday</li>
+        </ol>
+
+        <h2>unordered list</h2>
+        <ul>
+            <li>thursday</li>
+            <li>friday</li>
+        </ul>
+
+         <h2>Definition lists</h2>
+            <dl>
+                
+                <dd>HyperText Markup Language - a langauge for creating web pages</dd>
+            </dl>
+            
+        <h2>nested lists</h2>
+        <ol>
+            <li>frontend langauges</li>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+             </ul>
+             <li>backend languages</li>
+            <ul>
+                <li>Python</li>
+                <li>Java</li>
+                <li>PHP</li>
+             </ul>
+
+        </ol>
+
+
+        <img src="kofi.jpg" alt="Road between trees" width="500" height="300">
+
+      <h2>table</h2> 
+<table border="1">
+      <thead>
+      <tr>
+              <th>name</th>
+                <th>age</th>      
+                <th>gender</th>
+                 <th>country</th>
+        </tr>
+         </thead>
+         <tbody>
+        <tr>
+            <td>John</td>
+            <td>25</td>
+            <td>male</td>
+            <td>sudan</td>
+            </tr>
+        <tr>
+            <td>Jane</td>
+            <td>30</td>
+            <td>female</td>
+            <td>kenya</td>
+        </tr>
+<tr>
+            <td>sams</td>
+            <td>28</td>
+            <td>male</td>
+            <td>uganda</td>
+        </tr>
+ </tbody>
+ </table>
+<h2>emedding videos & audio</h2>
+<video width="320" height="240" controls>
+    <source src="beauty.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+
+<!-- You can place this inside your <body> tag -->
+<form action="#" method="post">
+  <label for="name">Name:</label>
+  <input type="text" id="name" name="name" placeholder="Enter your name" required>
+  <br><br>
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" name="email" placeholder="Enter your email" required>
+  <br><br>
+
+  <label for="age">Age:</label>
+  <input type="number" id="age" name="age" placeholder="Enter your age" required>
+  <br><br>
+
+  <label for="dob">Date of Birth:</label>
+  <input type="date" id="dob" name="dob" required>
+  <br><br>
+
+  <label>Gender:</label>
+  <input type="radio" id="male" name="gender" value="male" required>
+  <label for="male">Male</label>
+  <input type="radio" id="female" name="gender" value="female">
+  <label for="female">Female</label>
+  <br><br>
+
+  <label for="bio">Bio:</label>
+  <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Tell us about yourself"></textarea>
+  <br><br>
+
+  <input type="submit" value="Submit">
+  <input type="reset" value="Reset">
+</form>
+        </body>
+        </html>
